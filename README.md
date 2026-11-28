@@ -124,7 +124,9 @@ Linux · Unix · Docker
   <img src="https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge" alt="John the Ripper" />
 </p>
 
-Password auditing and hash cracking in CTF and lab environments.
+- Web security: SQL injection fundamentals and testing in lab environments
+- Password auditing and hash cracking with Hashcat and John the Ripper
+- Practical security challenges through Capture the Flag competitions
 
 ### Game development
 
