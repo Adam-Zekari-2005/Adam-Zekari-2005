@@ -25,6 +25,8 @@ I am also interested in cybersecurity and networked systems, particularly in und
 - Neural networks and reinforcement learning
 - Game AI and interactive simulation
 - Data analysis, signal processing and visualisation
+- Cybersecurity challenges, password auditing and hash analysis
+- Linux/Unix environments and systems programming
 
 ---
 
@@ -61,30 +63,67 @@ A collaborative project analysing historical weather data from Strasbourg–Entz
 ### Programming languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,dart,js&perline=7" alt="C, C++, C#, Java, Python, Dart, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,dart,js,rust&perline=8" alt="C, C++, C#, Java, Python, Dart, JavaScript, Rust" />
 </p>
+
+Assembly language · SQL
 
 ### Web development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,django,spring" alt="HTML, CSS, Django, Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=html,css,django,spring" alt="HTML, CSS, Django, Spring" />
 </p>
 
-### Databases
+HTML · CSS · Django · Spring Boot
+
+### Artificial intelligence & scientific computing
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="PyTorch, TensorFlow" />
+</p>
+
+PyTorch · TensorFlow / Keras · NumPy · pandas · Matplotlib
+
+### Databases & Business Intelligence
 
 <p>
   <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
 </p>
-
-### Business Intelligence
 
 <p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Microsoft Power BI" />
 </p>
 
-### Infrastructure
+### Systems & infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=linux,docker" alt="Linux, Docker" />
 </p>
+
+Linux · Unix · Docker
+
+### Cybersecurity
+
+<p>
+  <img src="https://img.shields.io/badge/Hashcat-333333?style=for-the-badge" alt="Hashcat" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge" alt="John the Ripper" />
+</p>
+
+Password auditing and hash cracking in CTF and lab environments.
+
+### Game development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" />
+</p>
+
+---
+
+## CTF participation
+
+### Rhintech CTF — Mulhouse, France
+**November 2026**
+
+Participated in cybersecurity challenges, applying practical security
+skills in a Capture the Flag environment.
