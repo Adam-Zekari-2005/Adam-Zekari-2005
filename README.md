@@ -44,6 +44,14 @@ A reinforcement learning project integrating a PPO-controlled opponent into a Un
 
 **Technologies:** Unity, PPO, reinforcement learning
 
+### [EnsiConnect](https://github.com/Amine-Azhari/EnsiConnect)
+
+A collaborative student-support application developed for ENSISA. The application connects students through help requests, tutoring sessions, user profiles and messaging.
+
+Developed as part of a team project, using Flutter for the application interface and Firebase services for data storage.
+
+**Technologies:** Dart, Flutter, Firebase, Cloud Firestore
+
 ### [DjangoChat](https://github.com/Adam-Zekari-2005/DjangoChat)
 
 A web chat application with user accounts, discussion rooms and password-protected access to rooms. The project combines a Django backend with a JavaScript interface and SQLite storage.
@@ -75,6 +83,12 @@ Assembly language · SQL
 </p>
 
 HTML · CSS · Django · Spring Boot
+
+### Mobile development & backend services
+
+<p>
+  <img src="https://skillicons.dev/icons?i=dart,flutter,firebase" alt="Dart, Flutter, Firebase" />
+</p>
 
 ### Artificial intelligence & scientific computing
 
