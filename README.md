@@ -58,22 +58,38 @@ A collaborative project analysing historical weather data from Strasbourg–Entz
 
 ## Technologies
 
-### Languages
+### Programming languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css" alt="C, C++, Python, JavaScript, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,dart,js&perline=7" alt="C, C++, C#, Java, Python, Dart, JavaScript" />
 </p>
 
-### Frameworks & development
+### Web development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=django,pytorch,tensorflow,unity,sqlite" alt="Django, PyTorch, TensorFlow, Unity, SQLite" />
+  <img src="https://skillicons.dev/icons?i=html,css,django" alt="HTML, CSS, Django" />
 </p>
 
-### Scientific computing
+### Artificial intelligence & scientific computing
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="PyTorch, TensorFlow" />
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+</p>
+
+### Databases & infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,docker" alt="SQLite, Docker" />
+</p>
+
+### Game development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" />
 </p>
