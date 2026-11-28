@@ -67,29 +67,24 @@ A collaborative project analysing historical weather data from Strasbourg–Entz
 ### Web development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,django" alt="HTML, CSS, Django" />
+  <img src="https://skillicons.dev/icons?i=html,css,django,spring" alt="HTML, CSS, Django, Spring Boot" />
 </p>
 
-### Artificial intelligence & scientific computing
+### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="PyTorch, TensorFlow" />
+  <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
 </p>
 
+### Business Intelligence
+
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
 </p>
 
-### Databases & infrastructure
+### Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=sqlite,docker" alt="SQLite, Docker" />
-</p>
-
-### Game development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
 </p>
