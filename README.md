@@ -20,7 +20,7 @@ I am also interested in cybersecurity and networked systems, particularly in und
 
 ## Areas of work
 
-- Web application development with Django and JavaScript
+- Backend and full-stack web application development
 - Algorithms, data structures and search methods
 - Neural networks and reinforcement learning
 - Game AI and interactive simulation
