@@ -4,7 +4,7 @@
 
 ### Computer Science & Networks Engineering Student
 
-**Software Development · Artificial Intelligence · Cybersecurity**
+**Software Development · Artificial Intelligence · Data Science · Cybersecurity**
 
 </div>
 
