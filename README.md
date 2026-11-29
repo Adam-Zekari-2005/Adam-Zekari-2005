@@ -113,9 +113,10 @@ PyTorch · TensorFlow / Keras · NumPy · pandas · Matplotlib
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,docker" alt="Linux, Docker" />
+  <img src="https://img.shields.io/badge/Eclipse_Jetty-FC390E?style=for-the-badge&logo=jetty&logoColor=white" alt="Eclipse Jetty" />
 </p>
 
-Linux · Unix · Docker
+Linux · Unix · Docker · Eclipse Jetty
 
 ### Cybersecurity
 
