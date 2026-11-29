@@ -143,3 +143,8 @@ Linux · Unix · Docker
 
 Participated in cybersecurity challenges, applying practical security
 skills in a Capture the Flag environment.
+
+## Contact
+
+- LinkedIn: [Adam Zekari](https://www.linkedin.com/in/adam-zekari-ab724b309/)
+- Email: [azekari2005@gmail.com](mailto:azekari2005@gmail.com)
